@@ -1,231 +1,611 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
-    <meta charset="utf-8">
-    <title>Henilsinh Raj</title>
-   <meta content="width=device-width, initial-scale=1.0" name="viewport">
-<meta content="Henilsinh Raj, AI Developer, AI Researcher, Portfolio, Axamine AI, AI in Healthcare, Machine Learning Expert, AI Solutions, Research Papers, Technology Enthusiast, Web Development" name="keywords">
-<meta content="Welcome to Henilsinh Raj's official portfolio. Discover his journey as an AI developer, researcher, and founder of Axamine AI, specializing in AI-powered healthcare solutions and groundbreaking research." name="description">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Henilsinh Raj, AI Engineer</title>
+<meta name="description" content="Henilsinh Raj, AI engineer for LLM systems, speech and voice agents, and on-device inference. Includes a live in-browser demo of Indic-Lekhan streaming speech recognition.">
+<meta name="theme-color" content="#09090d">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 64 64%22%3E%3Cdefs%3E%3ClinearGradient id=%22g%22 x1=%220%22 y1=%220%22 x2=%221%22 y2=%221%22%3E%3Cstop offset=%220%22 stop-color=%22%23ff7a45%22/%3E%3Cstop offset=%221%22 stop-color=%22%23ffd27f%22/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width=%2264%22 height=%2264%22 rx=%2216%22 fill=%22url(%23g)%22/%3E%3Ctext x=%2232%22 y=%2242%22 font-family=%22Arial,sans-serif%22 font-size=%2226%22 font-weight=%22700%22 text-anchor=%22middle%22 fill=%22%231c1006%22%3EHR%3C/text%3E%3C/svg%3E">
+<meta property="og:title" content="Henilsinh Raj, AI Engineer">
+<meta property="og:description" content="LLM systems, speech and voice agents, and on-device inference. Includes a live in-browser Indic speech recognition demo.">
+<script>document.documentElement.classList.add("js")</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Noto+Sans+Devanagari:wght@500&family=Noto+Sans+Tamil:wght@500&family=Noto+Sans+Telugu:wght@500&family=Noto+Naskh+Arabic:wght@500&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#09090d;--card:rgba(255,255,255,.035);--card2:rgba(255,255,255,.06);--line:rgba(255,255,255,.08);--line2:rgba(255,255,255,.15);--ink:#f3f3f7;--soft:#a6a6bb;--mute:#73738c;--acc:#ff8a4c;--acc2:#ffc46b;--live:#34d399;--grad:linear-gradient(120deg,#ff7a45 0%,#ffa955 50%,#ffd27f 100%);--spec0:#0e0e15;--spec1:#ff7a45;--spec2:#ffeccc}
+*{box-sizing:border-box;min-width:0}
+[hidden]{display:none!important}
+html{scroll-padding-top:80px;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 Inter,"Noto Sans Devanagari","Noto Sans Tamil","Noto Sans Telugu","Noto Naskh Arabic",system-ui,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
+body::before{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;background:radial-gradient(1000px 600px at 8% -10%,rgba(255,122,69,.17),transparent 62%),radial-gradient(900px 600px at 100% 0%,rgba(132,110,255,.13),transparent 60%)}
+a{color:var(--acc2)}
+p{margin:0}
+h1,h2,h3,h4{margin:0;font-family:Sora,Inter,sans-serif;text-wrap:balance}
+.wrap{max-width:1180px;margin:0 auto;padding:0 max(4vw,20px)}
+.mono{font-family:"JetBrains Mono",ui-monospace,monospace}
+.grad{background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+.hi{font-family:"Noto Sans Devanagari",sans-serif}.ta{font-family:"Noto Sans Tamil",sans-serif}.te{font-family:"Noto Sans Telugu",sans-serif}.ur{font-family:"Noto Naskh Arabic",serif}
+:focus-visible{outline:2px solid var(--acc2);outline-offset:3px}
+button{font:inherit;color:inherit}
+button[disabled]{opacity:.45;cursor:not-allowed}
 
+/* nav */
+.nav{position:sticky;top:0;z-index:50;background:rgba(9,9,13,.72);backdrop-filter:saturate(1.5) blur(16px);-webkit-backdrop-filter:saturate(1.5) blur(16px);border-bottom:1px solid var(--line)}
+.nav .wrap{display:flex;align-items:center;gap:26px;height:66px}
+.logo{display:flex;align-items:center;gap:11px;margin-right:auto;color:var(--ink);text-decoration:none;font:600 16px Sora,sans-serif;white-space:nowrap}
+.logo i{display:grid;place-items:center;width:34px;height:34px;border-radius:10px;background:var(--grad);color:#1c1006;font:700 13px Sora,sans-serif;font-style:normal}
+.nav nav{display:flex;gap:24px}
+.nav nav a{color:var(--soft);text-decoration:none;font-size:14.5px;font-weight:500;transition:color .15s}
+.nav nav a:hover{color:var(--ink)}
 
-    <!-- Favicon -->
-    <link href="img/favicon.ico" rel="icon">
+/* buttons */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;height:46px;padding:0 20px;border-radius:999px;border:1px solid var(--line2);background:var(--card);color:var(--ink);font:600 15px Inter,sans-serif;text-decoration:none;cursor:pointer;white-space:nowrap;transition:background .15s,border-color .15s,transform .15s}
+.btn:hover{background:var(--card2);border-color:rgba(255,255,255,.3)}
+.btn.pri{background:var(--grad);color:#1c1006;border:0;box-shadow:0 10px 34px -10px rgba(255,122,69,.75)}
+.btn.pri:hover{transform:translateY(-1px)}
+.btn.sm{height:38px;padding:0 15px;font-size:14px}
+.btn.ic{width:46px;padding:0}
+.socials{display:flex;gap:10px;margin-top:14px}
+.socials .btn{color:var(--soft)}.socials .btn:hover{color:var(--ink)}
+.btn svg{width:18px;height:18px;flex:none}
 
-    <!-- Google Web Fonts -->
-    <link rel="preconnect" href="https://fonts.gstatic.com">
-    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700;900&display=swap" rel="stylesheet"> 
+/* hero */
+.hero{padding:clamp(52px,8vw,112px) 0 clamp(40px,5vw,72px)}
+.hero-grid{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(36px,5vw,76px);align-items:center}
+.pill{display:inline-flex;align-items:center;gap:9px;padding:6px 14px 6px 11px;border-radius:999px;border:1px solid var(--line2);background:var(--card);font-size:13.5px;color:var(--soft)}
+.pill i{width:8px;height:8px;border-radius:50%;background:var(--grad)}
+h1{font-size:clamp(50px,7.4vw,96px);font-weight:700;line-height:.98;letter-spacing:-.05em;margin-top:24px}
+.tagline{font-size:clamp(19px,1.9vw,23px);line-height:1.5;color:var(--soft);margin-top:24px;max-width:33ch}
+.tagline b{color:var(--ink);font-weight:500}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:34px}
+.teaser{display:block;position:relative;border-radius:24px;border:1px solid var(--line2);background:linear-gradient(180deg,rgba(255,255,255,.06),rgba(255,255,255,.02));padding:18px;text-decoration:none;color:var(--ink);box-shadow:0 40px 100px -40px rgba(255,122,69,.45);transition:transform .25s,border-color .25s}
+.teaser:hover{transform:translateY(-3px);border-color:rgba(255,169,85,.45)}
+.teaser-top{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:2px 4px 14px;font-size:13px;color:var(--mute)}
+.badge{display:inline-flex;align-items:center;gap:8px;padding:4px 11px;border-radius:999px;background:rgba(52,211,153,.12);color:var(--live);font-weight:600;font-size:12.5px}
+.badge i{width:7px;height:7px;border-radius:50%;background:var(--live);animation:blink 1.6s ease-in-out infinite}
+@keyframes blink{50%{opacity:.25}}
+.teaser .spec{position:relative;height:clamp(170px,19vw,230px);border-radius:16px;overflow:hidden;background:var(--spec0)}
+.teaser canvas{position:absolute;inset:0;width:100%;height:100%}
+.greet{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;margin-top:12px}
+.greet div{text-align:center;padding:9px 4px;border-radius:12px;background:var(--card);border:1px solid var(--line)}
+.greet span{display:block;font-size:clamp(16px,1.6vw,20px);line-height:1.35;white-space:nowrap}
+.greet small{font-size:12px;color:var(--mute)}
+.teaser-foot{display:flex;justify-content:space-between;align-items:center;gap:14px;padding:16px 4px 2px;font-size:14.5px;color:var(--soft)}
+.teaser-foot b{color:var(--acc2);font-weight:600;white-space:nowrap}
 
-    <!-- Font Awesome -->
-    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.10.0/css/all.min.css" rel="stylesheet">
+/* stat strip */
+.strip{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));margin:0;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.strip div{padding:26px 24px 26px 0}
+.strip div+div{padding-left:24px;border-left:1px solid var(--line)}
+.strip dt{font:700 clamp(26px,2.8vw,34px)/1.1 Sora,sans-serif;letter-spacing:-.03em;white-space:nowrap}
+.strip dd{margin:8px 0 0;font-size:14px;color:var(--soft);line-height:1.5}
 
-    <!-- Libraries Stylesheet -->
-    <link href="lib/owlcarousel/assets/owl.carousel.min.css" rel="stylesheet">
-    <link href="lib/lightbox/css/lightbox.min.css" rel="stylesheet">
+/* sections */
+.section{padding:clamp(72px,9vw,128px) 0 0}
+.eyebrow{font:500 12.5px "JetBrains Mono",monospace;letter-spacing:.1em;text-transform:uppercase;color:var(--acc2)}
+h2{font-size:clamp(32px,4.3vw,52px);font-weight:700;line-height:1.06;letter-spacing:-.04em;margin-top:14px}
+.lead{font-size:clamp(16.5px,1.4vw,18px);color:var(--soft);margin-top:18px;max-width:64ch}
+.chips{display:flex;flex-wrap:wrap;gap:7px}
+.chip{font:500 12.5px "JetBrains Mono",monospace;padding:4px 10px;border-radius:7px;background:var(--card2);border:1px solid var(--line);color:var(--soft);white-space:nowrap}
 
-    <!-- Customized Bootstrap Stylesheet -->
-    <link href="css/style.css" rel="stylesheet">
+/* demo app window */
+.app{margin-top:44px;border-radius:24px;border:1px solid var(--line2);background:linear-gradient(180deg,rgba(255,255,255,.055),rgba(255,255,255,.018));box-shadow:0 50px 140px -50px rgba(255,122,69,.4);overflow:hidden}
+.app-bar{display:flex;align-items:center;gap:14px;padding:12px 16px;border-bottom:1px solid var(--line);background:rgba(0,0,0,.28)}
+.dots{display:flex;gap:7px;flex:none}.dots i{width:11px;height:11px;border-radius:50%;background:#34343f}
+.url{flex:1;font:12.5px "JetBrains Mono",monospace;color:var(--mute);background:rgba(255,255,255,.04);border:1px solid var(--line);border-radius:8px;padding:6px 12px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.app-bar a{font-size:14px;font-weight:600;color:var(--ink);text-decoration:none;white-space:nowrap}
+.app-bar a:hover{color:var(--acc2)}
+.app-body{display:grid;grid-template-columns:minmax(0,380px) minmax(0,1fr)}
+.app-left{display:flex;flex-direction:column;gap:24px;padding:28px;border-right:1px solid var(--line)}
+.app-right{display:flex;flex-direction:column;gap:16px;padding:28px}
+.label{font:500 11.5px "JetBrains Mono",monospace;letter-spacing:.09em;text-transform:uppercase;color:var(--mute);margin-bottom:10px}
+.langs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px}
+.langs button{display:flex;flex-direction:column;align-items:center;gap:1px;padding:10px 2px 8px;border-radius:14px;border:1px solid var(--line);background:var(--card);color:var(--mute);font-size:12px;font-weight:500;cursor:pointer;transition:border-color .15s,background .15s}
+.langs button span:first-child{font-size:18px;line-height:1.5;color:var(--ink)}
+.langs button:hover{border-color:var(--line2)}
+.langs button[aria-pressed=true]{border-color:rgba(255,160,90,.75);background:rgba(255,122,69,.13);color:var(--acc2)}
+.mic-wrap{text-align:center}
+.mic{display:inline-flex;flex-direction:column;align-items:center;gap:14px;border:0;background:none;cursor:pointer;font-weight:600;font-size:15px;padding:6px}
+.mic-c{position:relative;display:grid;place-items:center;width:108px;height:108px;border-radius:50%;background:var(--grad);color:#1c1006;box-shadow:0 18px 50px -14px rgba(255,122,69,.85);transition:transform .2s,background .2s}
+.mic:hover .mic-c{transform:scale(1.05)}
+.mic-c svg{width:38px;height:38px}
+.mic .i-stop{display:none}
+.mic.on .i-stop{display:block}.mic.on .i-mic{display:none}
+.mic.on .mic-c{background:#ff5252;box-shadow:0 18px 50px -14px rgba(255,82,82,.9)}
+.mic-c::before,.mic-c::after{content:"";position:absolute;inset:-12px;border-radius:50%;border:2px solid rgba(255,110,90,.5);opacity:0}
+.mic.on .mic-c::before{animation:ring 1.8s ease-out infinite}
+.mic.on .mic-c::after{animation:ring 1.8s ease-out .9s infinite}
+@keyframes ring{from{transform:scale(.85);opacity:.9}to{transform:scale(1.4);opacity:0}}
+.bar{height:3px;border-radius:2px;background:rgba(255,255,255,.08);overflow:hidden;margin-top:18px}
+.bar i{display:block;height:100%;width:0;background:var(--grad);transition:width .2s}
+.status{font-size:13.5px;color:var(--soft);min-height:22px;margin-top:10px}
+.mic-wrap .status{text-align:center}
+.samples{display:flex;flex-wrap:wrap;gap:8px}
+.samples button{padding:8px 14px;border-radius:999px;border:1px solid var(--line2);background:var(--card);font-size:14px;font-weight:500;cursor:pointer;transition:border-color .15s}
+.samples button:hover{border-color:var(--acc)}
+.samples button span{margin-left:7px;color:var(--mute);font-size:12.5px}
+.samples .status{margin:0}
+.upload{position:relative;display:inline-flex;align-items:center;gap:8px;margin-top:auto;font-size:14px;color:var(--soft);cursor:pointer;width:max-content;max-width:100%}
+.upload:hover{color:var(--ink)}
+.upload input{position:absolute;inset:0;opacity:0;cursor:pointer;width:100%}
+.upload svg{width:16px;height:16px}
+.live{position:relative;height:118px;border-radius:14px;overflow:hidden;background:var(--spec0);border:1px solid var(--line)}
+.live canvas{position:absolute;inset:0;width:100%;height:100%}
+.live .note{position:absolute;inset:0;display:grid;place-items:center;padding:0 18px;text-align:center;font-size:13.5px;color:var(--mute)}
+.live .meter{position:absolute;left:0;bottom:0;height:3px;width:0;background:var(--live);transition:width .1s}
+.text{flex:1;min-height:170px;border-radius:14px;border:1px solid var(--line);background:rgba(0,0,0,.28);padding:20px 22px;font-size:clamp(21px,2.1vw,27px);line-height:1.65;overflow-wrap:anywhere}
+.text:empty::before{content:attr(data-empty);color:var(--mute);font:15.5px/1.6 Inter,sans-serif}
+.ref{font-size:14px;color:var(--soft)}
+.meta{display:flex;flex-wrap:wrap;gap:6px 22px;margin:0;font:12.5px "JetBrains Mono",monospace;color:var(--mute)}
+.meta div{display:flex;gap:7px}.meta dt{margin:0}.meta dd{margin:0;color:var(--ink)}
+details>summary{cursor:pointer;list-style:none;font-size:14px;font-weight:500;color:var(--soft);display:inline-flex;align-items:center;gap:8px}
+details>summary::-webkit-details-marker{display:none}
+details>summary::before{content:"+";display:grid;place-items:center;width:20px;height:20px;border-radius:6px;border:1px solid var(--line2);font:500 14px/1 Inter;color:var(--acc2)}
+details[open]>summary::before{content:"\2212"}
+details>summary:hover{color:var(--ink)}
+.more{border-top:1px solid var(--line);padding-top:14px}
+.pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin-top:12px;max-width:420px}
+.pair button{padding:10px 12px;border-radius:12px;border:1px solid var(--line);background:var(--card);cursor:pointer;font-weight:600;font-size:14.5px;text-align:left}
+.pair button small{display:block;font-weight:400;font-size:12.5px;color:var(--mute)}
+.pair button[aria-pressed=true]{border-color:rgba(255,160,90,.75);background:rgba(255,122,69,.13)}
+.facts{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin-top:18px}
+.fact{padding:18px 20px;border-radius:18px;border:1px solid var(--line);background:var(--card)}
+.fact b{display:block;font:700 22px/1.2 Sora,sans-serif;letter-spacing:-.02em}
+.fact span{font-size:14px;color:var(--soft)}
+.acc{margin-top:22px}
+.acc-body{margin-top:16px;padding:20px 22px;border-radius:18px;border:1px solid var(--line);background:var(--card)}
+.scroll{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:14.5px}
+th,td{padding:10px 12px;border-bottom:1px solid var(--line);text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}
+th:first-child,td:first-child{text-align:left}
+th{font:500 12px "JetBrains Mono",monospace;letter-spacing:.06em;text-transform:uppercase;color:var(--mute)}
+tr:last-child td{border-bottom:0}
+.small{font-size:14px;color:var(--soft);margin-top:14px;max-width:92ch}
+
+/* cards */
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:16px;margin-top:40px}
+.grid.g2{grid-template-columns:repeat(2,minmax(0,1fr))}
+.card{display:flex;flex-direction:column;gap:12px;padding:24px;border-radius:20px;border:1px solid var(--line);background:var(--card);transition:border-color .2s,transform .2s,background .2s}
+.card:hover{border-color:var(--line2);background:var(--card2);transform:translateY(-2px)}
+.card h3{font-size:19px;font-weight:600;letter-spacing:-.02em}
+.card p{font-size:15px;color:var(--soft)}
+.card .nums{display:flex;flex-wrap:wrap;gap:8px 22px;margin-top:auto;padding-top:6px}
+.card .nums span{font-size:13px;color:var(--mute)}
+.card .nums b{display:block;font:600 18px Sora,sans-serif;color:var(--ink);white-space:nowrap}
+.go{display:inline-flex;align-items:center;gap:6px;font-size:14.5px;font-weight:600;color:var(--acc2);text-decoration:none}
+.go:hover{text-decoration:underline;text-underline-offset:4px}
+.top{display:flex;justify-content:space-between;align-items:flex-start;gap:12px}
+.kind{font:500 11.5px "JetBrains Mono",monospace;letter-spacing:.08em;text-transform:uppercase;color:var(--mute)}
+
+/* feature (gpt-oss) */
+.feature{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:clamp(24px,4vw,56px);margin-top:44px;padding:clamp(22px,3vw,36px);border-radius:24px;border:1px solid var(--line2);background:linear-gradient(160deg,rgba(132,110,255,.09),rgba(255,255,255,.02) 55%)}
+.feature h3{font-size:clamp(22px,2.2vw,28px);font-weight:600;letter-spacing:-.03em;margin-top:14px}
+.feature p{color:var(--soft);margin-top:12px}
+.warn{margin-top:16px;padding:12px 16px;border-radius:12px;border:1px solid rgba(255,138,76,.3);background:rgba(255,122,69,.08);font-size:14px;color:var(--soft)}
+.feature .cta{margin-top:22px}
+.feature details{margin-top:20px}
+pre{margin:12px 0 0;padding:14px 16px;border-radius:12px;border:1px solid var(--line);background:rgba(0,0,0,.35);font:12.5px/1.6 "JetBrains Mono",monospace;color:var(--soft);overflow-x:auto}
+.chart{padding:22px;border-radius:18px;border:1px solid var(--line);background:rgba(0,0,0,.25);align-self:start}
+.chart h4{font-size:16px;font-weight:600}
+.chart .sub{font-size:13.5px;color:var(--mute);margin-top:6px}
+.dumb{display:grid;gap:18px;margin-top:20px}
+.dumb h4{font:500 12px "JetBrains Mono",monospace;letter-spacing:.06em;text-transform:uppercase;color:var(--mute);margin-bottom:6px}
+.row{display:grid;grid-template-columns:4.6em minmax(0,1fr) 3.4em;align-items:center;gap:12px;min-height:34px}
+.row b{font-weight:500;font-size:14.5px}
+.track{position:relative;height:26px}
+.track::before{content:"";position:absolute;left:0;right:0;top:50%;border-top:1px dashed var(--line2)}
+.span{position:absolute;top:50%;height:6px;margin-top:-3px;background:var(--grad);opacity:.5;border-radius:3px}
+.dot{position:absolute;top:50%;width:14px;height:14px;margin:-7px 0 0 -7px;border-radius:50%;border:2px solid var(--acc);background:var(--bg)}
+.dot.ft{background:var(--acc2);border-color:var(--acc2)}
+.gain{font:600 15px Sora,sans-serif;color:var(--live);text-align:right;white-space:nowrap}
+.axis{display:grid;grid-template-columns:4.6em minmax(0,1fr) 3.4em;gap:12px;font:12px "JetBrains Mono",monospace;color:var(--mute);margin-top:8px}
+.key{display:flex;flex-wrap:wrap;gap:18px;font-size:13px;color:var(--soft);margin-top:14px}
+.key i{display:inline-block;width:11px;height:11px;border-radius:50%;border:2px solid var(--acc);margin-right:7px;vertical-align:-1px}
+.key i.ft{background:var(--acc2);border-color:var(--acc2)}
+
+/* timeline */
+.tl{list-style:none;margin:44px 0 0;padding:0;position:relative}
+.tl::before{content:"";position:absolute;left:calc(13em + 15px);top:10px;bottom:10px;width:1px;background:linear-gradient(var(--line2),transparent)}
+.tl li{display:grid;grid-template-columns:13em minmax(0,1fr);gap:40px;padding-bottom:44px;position:relative}
+.tl li::before{content:"";position:absolute;left:calc(13em + 10px);top:9px;width:11px;height:11px;border-radius:50%;background:var(--bg);border:2px solid var(--acc)}
+.tl .when{font:500 13px "JetBrains Mono",monospace;color:var(--mute);padding-top:3px;text-align:right}
+.tl h3{font-size:21px;font-weight:600;letter-spacing:-.02em}
+.tl h3 span{color:var(--acc2)}
+.tl .where{font-size:14px;color:var(--mute);margin-top:2px}
+.tl p.sum{color:var(--soft);margin-top:12px}
+.tl ul{margin:12px 0 0;padding:0;list-style:none;display:grid;gap:8px}
+.tl ul li{display:block;padding:0 0 0 20px;position:relative;color:var(--soft);font-size:15px}
+.tl ul li::before{content:"";position:absolute;left:2px;top:.72em;width:7px;height:2px;border:0;border-radius:1px;background:var(--acc)}
+.tl .chips{margin-top:16px}
+
+/* skills */
+.skills{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:40px}
+.skills .card h3{font-size:16px}
+.edu{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:16px}
+
+/* contact */
+.contact{margin-top:clamp(72px,9vw,128px);padding:clamp(32px,5vw,64px);border-radius:28px;border:1px solid var(--line2);background:radial-gradient(700px 360px at 100% 0%,rgba(255,122,69,.2),transparent 65%),radial-gradient(600px 320px at 0% 100%,rgba(132,110,255,.14),transparent 65%),rgba(255,255,255,.025);text-align:center}
+.contact h2{max-width:20ch;margin-left:auto;margin-right:auto}
+.contact .lead{margin-left:auto;margin-right:auto}
+.contact .cta{justify-content:center}
+footer{padding:36px 0 44px;font-size:13.5px;color:var(--mute)}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px}
+
+/* reveal */
+.js .reveal{opacity:0;transform:translateY(18px);transition:opacity .7s ease,transform .7s ease}
+.js .reveal.in{opacity:1;transform:none}
+
+@media (max-width:1000px){
+  .hero-grid,.app-body,.feature{grid-template-columns:minmax(0,1fr)}
+  .app-left{border-right:0;border-bottom:1px solid var(--line)}
+  .strip,.facts{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .strip div:nth-child(3){padding-left:0;border-left:0}
+  .strip div:nth-child(n+3){border-top:1px solid var(--line)}
+  .teaser{max-width:620px}
+}
+@media (max-width:760px){
+  .nav nav a:not(.keep){display:none}
+  .tl::before{left:5px}
+  .tl li{grid-template-columns:minmax(0,1fr);gap:6px;padding-left:30px}
+  .tl li::before{left:0}
+  .tl .when{text-align:left;padding:0}
+  .skills,.edu,.grid.g2{grid-template-columns:minmax(0,1fr)}
+}
+@media (max-width:520px){
+  .logo span{display:none}
+  .strip,.facts{grid-template-columns:minmax(0,1fr)}
+  .strip div,.strip div+div{padding:18px 0;border-left:0}
+  .strip div+div{border-top:1px solid var(--line)}
+  .app-left,.app-right{padding:20px}
+  .url{visibility:hidden}
+  .greet small{display:none}
+  .cta .btn:not(.ic){flex:1 1 auto}
+  .row,.axis{grid-template-columns:3.9em minmax(0,1fr) 3em;gap:8px}
+}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  .js .reveal{opacity:1;transform:none;transition:none}
+  .badge i,.mic.on .mic-c::before,.mic.on .mic-c::after{animation:none}
+}
+</style>
 </head>
+<body>
+<header class="nav"><div class="wrap">
+  <a class="logo" href="#top"><i>HR</i><span>Henilsinh Raj</span></a>
+  <nav aria-label="Main">
+    <a class="keep" href="#demo">Live demo</a><a href="#experience">Experience</a><a href="#models">Models</a><a href="#projects">Projects</a><a href="#research">Research</a><a href="#contact">Contact</a>
+  </nav>
+  <a class="btn sm" href="Henilsinh_Raj_CV.pdf" target="_blank" rel="noopener">CV</a>
+</div></header>
 
-<body data-spy="scroll" data-target=".navbar" data-offset="51">
-    <!-- Navbar Start -->
-    <nav class="navbar fixed-top shadow-sm navbar-expand-lg bg-light navbar-light py-3 py-lg-0 px-lg-5">
-        <a href="index.html" class="navbar-brand ml-lg-3">
-            <h1 class="m-0 display-5"><span class="text-primary">Henilsinh </span>Raj</h1>
-        </a>
-        <button type="button" class="navbar-toggler" data-toggle="collapse" data-target="#navbarCollapse">
-            <span class="navbar-toggler-icon"></span>
-        </button>
-        <div class="collapse navbar-collapse px-lg-3" id="navbarCollapse">
-            <div class="navbar-nav m-auto py-0">
-                <a href="#home" class="nav-item nav-link active">Home</a>
-                <a href="#about" class="nav-item nav-link">About</a>
-                <!-- <a href="#qualification" class="nav-item nav-link">Quality</a> -->
-                <!-- <a href="#skill" class="nav-item nav-link">Skill</a> -->
-                <!-- <a href="#service" class="nav-item nav-link">Service</a> -->
-                <!-- <a href="#portfolio" class="nav-item nav-link">Portfolio</a> -->
-                <!-- <a href="#testimonial" class="nav-item nav-link">Review</a> -->
-                <!-- <a href="#blog" class="nav-item nav-link">Blog</a> -->
-                <a href="#contact" class="nav-item nav-link">Contact</a>
-            </div>
-            <!-- <a href="" class="btn btn-outline-primary d-none d-lg-block">Hire Me</a> -->
-        </div>
-    </nav>
-    <!-- Navbar End -->
-
-
-    <!-- Video Modal Start -->
-    <div class="modal fade" id="videoModal" tabindex="-1" role="dialog" aria-labelledby="exampleModalLabel" aria-hidden="true">
-        <div class="modal-dialog" role="document">
-            <div class="modal-content">
-                <div class="modal-body">
-                    <button type="button" class="close" data-dismiss="modal" aria-label="Close">
-                        <span aria-hidden="true">&times;</span>
-                    </button>        
-                    <!-- 16:9 aspect ratio -->
-                    <div class="embed-responsive embed-responsive-16by9">
-                        <iframe class="embed-responsive-item" src="" id="video"  allowscriptaccess="always" allow="autoplay"></iframe>
-                    </div>
-                </div>
-            </div>
-        </div>
+<main id="top">
+<section class="hero"><div class="wrap">
+  <div class="hero-grid">
+    <div class="reveal">
+      <span class="pill"><i></i>AI Engineer, Hyderabad, India</span>
+      <h1>Henilsinh Raj</h1>
+      <p class="tagline">I take models from notebook to deployed product: <b>LLM fine-tuning</b>, <b>speech pipelines for Indian languages</b> and <b>on-device inference</b>, plus the APIs and apps around them.</p>
+      <div class="cta">
+        <a class="btn pri" href="#demo">Try my live speech demo</a>
+        <a class="btn" href="Henilsinh_Raj_CV.pdf" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v11m0 0l-4.5-4.5M12 15l4.5-4.5M5 20h14"/></svg>Download CV</a>
+      </div>
+      <div class="socials">
+        <a class="btn ic" href="https://github.com/Henil21" target="_blank" rel="noopener" aria-label="GitHub"><svg viewBox="0 0 16 16" fill="currentColor"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0016 8c0-4.42-3.58-8-8-8z"/></svg></a>
+        <a class="btn ic" href="https://huggingface.co/Henil1" target="_blank" rel="noopener" aria-label="Hugging Face"><span aria-hidden="true" style="font-size:19px">🤗</span></a>
+        <a class="btn ic" href="https://www.linkedin.com/in/henilsinh-raj" target="_blank" rel="noopener" aria-label="LinkedIn"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 110-4.13 2.06 2.06 0 010 4.13zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.72v20.56C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.72V1.72C24 .77 23.2 0 22.22 0z"/></svg></a>
+        <a class="btn ic" href="mailto:henilsinhrajraj@gmail.com" aria-label="Email"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3.5 6.5l8.5 6.5 8.5-6.5"/></svg></a>
+      </div>
     </div>
-    <!-- Video Modal End -->
+    <a class="teaser reveal" href="#demo" aria-label="Go to the live Indic-Lekhan demo">
+      <div class="teaser-top"><span class="badge"><i></i>Live demo</span><span class="mono">Indic-Lekhan, 28 MB</span></div>
+      <div class="spec"><canvas id="heroSpec" aria-hidden="true"></canvas></div>
+      <div class="greet">
+        <div><span class="hi">नमस्ते</span><small>Hindi</small></div>
+        <div><span class="ta">வணக்கம்</span><small>Tamil</small></div>
+        <div><span class="te">నమస్కారం</span><small>Telugu</small></div>
+        <div><span class="ur" dir="rtl">آداب</span><small>Urdu</small></div>
+      </div>
+      <div class="teaser-foot"><span>My streaming speech recognizer, running on your device.</span><b>Try it &#8595;</b></div>
+    </a>
+  </div>
+</div></section>
 
+<div class="wrap"><dl class="strip reveal">
+  <div><dt class="grad">705/705</dt><dd>tensors matched porting a 444M ASR model to GGUF, transcripts byte-identical to PyTorch</dd></div>
+  <div><dt class="grad">28 MB</dt><dd>streaming speech recognition for Hindi, Tamil, Telugu and Urdu</dd></div>
+  <div><dt class="grad">8</dt><dd>Indic TTS languages shipped fully offline on Android</dd></div>
+  <div><dt class="grad">Best Paper</dt><dd>FICTA-2025, a Transformer model for Hindi tokenization and generation</dd></div>
+</dl></div>
 
-    <!-- Header Start -->
-    <div class="container-fluid bg-primary d-flex align-items-center mb-5 py-5" id="home" style="min-height: 100vh;">
-        <div class="container">
-            <div class="row align-items-center">
-                <div class="col-lg-5 px-5 pl-lg-0 pb-5 pb-lg-0">
-                    <img class="img-fluid w-100 rounded-circle shadow-sm" src="img/Henil.jpg" alt="">
-                </div>
-                <div class="col-lg-7 text-center text-lg-left">
-                    <h3 class="text-white font-weight-normal mb-3">I'm</h3>
-                    <h1 class="display-3 text-uppercase text-primary mb-2" style="-webkit-text-stroke: 2px #ffffff;">Henilsinh Raj</h1>
-                    <h1 class="typed-text-output d-inline font-weight-lighter text-white"></h1>
-                    <div class="typed-text d-none">Founder, Author, researcher , CEO , Ai developer</div>
-                    <div class="d-flex align-items-center justify-content-center justify-content-lg-start pt-5">
-                        <!-- <a href="" class="btn btn-outline-light mr-5">Download CV</a> -->
-                        <!-- <button type="button" class="btn-play" data-toggle="modal" -->
-                            <!-- data-src="https://www.youtube.com/embed/DWRcNpR6Kdc" data-target="#videoModal"> -->
-                            <span></span>
-                        </button>
-                        <!-- <h5 class="font-weight-normal text-white m-0 ml-4 d-none d-sm-block">Play Video</h5> -->
-                    </div>
-                </div>
-            </div>
-        </div>
+<!--demo-start-->
+<section class="section" id="demo"><div class="wrap">
+  <div class="reveal">
+    <span class="eyebrow">Featured Hugging Face Space</span>
+    <h2>Indic-Lekhan: <span class="grad">speech to text</span> in your browser</h2>
+    <p class="lead">My 25.8M-parameter streaming Zipformer transducer for Hindi, Tamil, Telugu and Urdu, built for low-end phones. The 28 MB model downloads once, then runs on your device with onnxruntime-web. Your audio never leaves the browser.</p>
+  </div>
+
+  <div class="app reveal">
+    <div class="app-bar">
+      <span class="dots" aria-hidden="true"><i></i><i></i><i></i></span>
+      <span class="url">huggingface.co/spaces/Henil1/indic-lekhan</span>
+      <a href="https://huggingface.co/Henil1/indic-lekhan" target="_blank" rel="noopener">Model card</a>
+      <a class="app-open" href="https://huggingface.co/spaces/Henil1/indic-lekhan" target="_blank" rel="noopener">Open Space &#8599;</a>
     </div>
-    <!-- Header End -->
-
-
-    <!-- About Start -->
-    <div class="container-fluid py-5" id="about">
-        <div class="container">
-            <div class="position-relative d-flex align-items-center justify-content-center">
-                <h1 class="display-1 text-uppercase text-white" style="-webkit-text-stroke: 1px #dee2e6;">About</h1>
-                <h1 class="position-absolute text-uppercase text-primary">About Me</h1>
-            </div>
-            <div class="row align-items-center">
-                <div class="col-lg-5 pb-4 pb-lg-0">
-                    <img class="img-fluid rounded w-100" src="img/Screenshot 2024-12-10 110732.png" alt="">
-                </div>
-                <div class="col-lg-7">
-                    <!-- <h3 class="mb-4">UI/UX Designer & Web Developer</h3> -->
-                    <p>An innovative AI enthusiast with a strong foundation in artificial intelligence and a proven track record of excellence in research, entrepreneurship, and leadership. As the founder of Axamine AI, I specialize in developing AI-powered diagnostic systems to enhance healthcare efficiency and accuracy. Recognized for contributions to the field, including the authorship of Fundamentals of Convolutional Neural Network, published at the age of 19.
-
-                        With extensive experience organizing national-level hackathons such as AI for India, I bring a collaborative and forward-thinking approach to problem-solving. I hold a Diploma in IT Management from SLS University and am currently pursuing a B.Tech in AI at Parul University.
-                        
-                        Highlights include: 
-                        Securing awards and government grants for Axamine AI's innovative solutions.
-                        Publishing my first research paper at 18 on CNN for tumor and chest disease detection.
-                        Designing AI models for unique applications, including deepfake detection and biogas prediction.
-                        Developing Nimbus, a cutting-edge LLM chatbot serving medical professionals and general users.</p>
-                    <div class="row mb-3">
-                        <div class="col-sm-6 py-2"><h6>Name: <span class="text-secondary">Henilsinh Raj</span></h6></div>
-                        <!-- <div class="col-sm-6 py-2"><h6>Birthday: <span class="text-secondary">1 April 1990</span></h6></div> -->
-                        <!-- <div class="col-sm-6 py-2"><h6>Degree: <span class="text-secondary">Master</span></h6></div> -->
-                        <!-- <div class="col-sm-6 py-2"><h6>Experience: <span class="text-secondary">10 Years</span></h6></div> -->
-                        <!-- <div class="col-sm-6 py-2"><h6>Phone: <span class="text-secondary">+012 345 6789</span></h6></div> -->
-                        <div class="col-sm-6 py-2"><h6>Email: <span class="text-secondary">henilsinhrajraj@gmail.com</span></h6></div>
-                        <!-- <div class="col-sm-6 py-2"><h6>Address: <span class="text-secondary">123 Street, New York, USA</span></h6></div> -->
-                        <!-- <div class="col-sm-6 py-2"><h6>Freelance: <span class="text-secondary">Available</span></h6></div> -->
-                    </div>
-                    <!-- <a href="" class="btn btn-outline-primary mr-4">Contact</a> -->
-                    <!-- <a href="mailto:henilsinhrajraj@gmail.com" class="btn btn-outline-primary mr-4">Contact</a> -->
-
-                    <!-- <a href="" class="btn btn-outline-primary">Learn More</a> -->
-                </div>
-            </div>
+    <div class="app-body">
+      <div class="app-left">
+        <div>
+          <div class="label" id="langLab">Language</div>
+          <div class="langs" id="lang" role="group" aria-labelledby="langLab">
+            <button type="button" data-v="hi" aria-pressed="true"><span class="hi">हिन्दी</span><span>Hindi</span></button>
+            <button type="button" data-v="ta" aria-pressed="false"><span class="ta">தமிழ்</span><span>Tamil</span></button>
+            <button type="button" data-v="te" aria-pressed="false"><span class="te">తెలుగు</span><span>Telugu</span></button>
+            <button type="button" data-v="ur" aria-pressed="false"><span class="ur">اردو</span><span>Urdu</span></button>
+          </div>
         </div>
-    </div>
-    <!-- About End -->
-
-
-    <!-- Qualification Start -->
-   
-    <!-- Skill End -->
-
-
-    
-    <!-- Contact Start -->
-    <div class="container-fluid py-5" id="contact">
-        <div class="container">
-            <div class="position-relative d-flex align-items-center justify-content-center mb-5">
-                <h1 class="display-1 text-uppercase text-white" style="-webkit-text-stroke: 1px #dee2e6;">Contact</h1>
-                <h1 class="position-absolute text-uppercase text-primary">Contact Me</h1>
-            </div>
-            <div class="row justify-content-center">
-                <div class="col-lg-8">
-                    <div class="contact-form text-center">
-                        <form action="https://formspree.io/f/xoqzzqen" method="POST">
-                            <div class="form-row mb-4">
-                                <div class="control-group col-sm-6 mb-3">
-                                    <input type="text" name="name" class="form-control p-4" placeholder="Your Name" required />
-                                </div>
-                                <div class="control-group col-sm-6 mb-3">
-                                    <input type="email" name="email" class="form-control p-4" placeholder="Your Email" required />
-                                </div>
-                            </div>
-                            <div class="control-group mb-4">
-                                <input type="text" name="subject" class="form-control p-4" placeholder="Subject" required />
-                            </div>
-                            <div class="control-group mb-4">
-                                <textarea name="message" class="form-control py-3 px-4" rows="5" placeholder="Message" required></textarea>
-                            </div>
-                            <div>
-                                <button class="btn btn-outline-primary" type="submit">Send Message</button>
-                            </div>
-                        </form>
-                    </div>
-                </div>
-            </div>
+        <div class="mic-wrap">
+          <button type="button" class="mic" id="mic">
+            <span class="mic-c" aria-hidden="true">
+              <svg class="i-mic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5.5 11a6.5 6.5 0 0013 0M12 17.5V21"/></svg>
+              <svg class="i-stop" viewBox="0 0 24 24"><rect x="7" y="7" width="10" height="10" rx="2" fill="currentColor"/></svg>
+            </span>
+            <span id="micLabel">Start microphone</span>
+          </button>
+          <div class="bar" aria-hidden="true"><i id="prog"></i></div>
+          <p class="status" id="status" role="status">The model loads on your first click (28 MB, cached after that).</p>
         </div>
-    </div>
-    
-   <!-- Contact End -->
-
-
-    <!-- Footer Start -->
-    <div class="container-fluid bg-primary text-white mt-5 py-5 px-sm-3 px-md-5">
-        <div class="container text-center py-5">
-            <div class="d-flex justify-content-center mb-4">
-                <a class="btn btn-light btn-social mr-2" href="https://x.com/HenilsinhR"><i class="fab fa-twitter"></i></a>
-                <!-- <a class="btn btn-light btn-social mr-2" href="#"><i class="fab fa-facebook-f"></i></a> -->
-                <a class="btn btn-light btn-social mr-2" href="https://www.linkedin.com/in/henilsinh-raj/"><i class="fab fa-linkedin-in"></i></a>
-                <a class="btn btn-light btn-social" href="https://www.instagram.com/henilsinh_raj/"><i class="fab fa-instagram"></i></a>
-            </div>
-          
-            <p class="m-0">&copy; <a class="text-white font-weight-bold" href="#">Henilsinh Raj</a>. All Rights Reserved. <a class="text-white font-weight-bold" href="https://htmlcodex.com"></a>
-            </p>
+        <div>
+          <div class="label">Or try a recorded sentence</div>
+          <div class="samples" id="samples"></div>
         </div>
+        <label class="upload"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 16V4m0 0L7.5 8.5M12 4l4.5 4.5M5 20h14"/></svg><span>Upload an audio file</span><input type="file" id="file" accept="audio/*" aria-label="Upload an audio file to transcribe"></label>
+      </div>
+      <div class="app-right">
+        <div class="live" id="liveBox"><canvas id="liveSpec" aria-hidden="true"></canvas><span class="note" id="liveNote">The log-mel features of your audio scroll here as the model reads them.</span><i class="meter" id="meter"></i></div>
+        <div class="text" id="text" data-empty="The transcript appears here, chunk by chunk, as you speak." aria-live="polite"></div>
+        <p class="ref" id="ref" hidden></p>
+        <dl class="meta">
+          <div><dt>Audio</dt><dd id="sAudio">0.0 s</dd></div>
+          <div><dt>Decode</dt><dd id="sTime">0.00 s</dd></div>
+          <div><dt>Real-time factor</dt><dd id="sRtf">n/a</dd></div>
+          <div><dt>Chunks</dt><dd id="sChunks">0</dd></div>
+        </dl>
+        <details class="more">
+          <summary>Streaming settings</summary>
+          <div class="pair" id="chunk" role="group" aria-label="Streaming chunk">
+            <button type="button" data-v="320ms" aria-pressed="true">320 ms chunks<small>lower latency</small></button>
+            <button type="button" data-v="640ms" aria-pressed="false">640 ms chunks<small>more accurate</small></button>
+          </div>
+        </details>
+      </div>
     </div>
-    <!-- Footer End -->
+  </div>
 
-    <!-- Scroll to Bottom -->
-    <i class="fa fa-2x fa-angle-down text-white scroll-to-bottom"></i>
+  <div class="facts reveal">
+    <div class="fact"><b>25.8M</b><span>parameters, trained with icefall on about 1,240 h of audio</span></div>
+    <div class="fact"><b>99 to 28 MB</b><span>with INT8 ONNX, within 0.4 WER of FP32</span></div>
+    <div class="fact"><b>320 / 640 ms</b><span>streaming chunks for latency or accuracy</span></div>
+    <div class="fact"><b>1 joiner each</b><span>per language, so Hindi stays Devanagari and Urdu stays Urdu script</span></div>
+  </div>
 
-    <!-- Back to Top -->
-    <a href="#" class="btn btn-outline-dark px-0 back-to-top"><i class="fa fa-angle-double-up"></i></a>
+  <details class="acc reveal">
+    <summary>Accuracy on the dev set and how this demo works</summary>
+    <div class="acc-body">
+      <div class="scroll"><table>
+        <thead><tr><th>WER / CER, %</th><th>Hindi</th><th>Tamil</th><th>Telugu</th><th>Urdu</th></tr></thead>
+        <tbody>
+          <tr><td>INT8, 320 ms</td><td>16.0 / 7.2</td><td>34.2 / 12.2</td><td>45.3 / 17.7</td><td>10.6 / 4.9</td></tr>
+          <tr><td>INT8, 640 ms</td><td>15.4 / 6.9</td><td>33.4 / 11.6</td><td>41.9 / 16.3</td><td>9.0 / 4.2</td></tr>
+          <tr><td>FP32, 640 ms</td><td>15.6 / 6.7</td><td>33.0 / 11.6</td><td>42.0 / 16.4</td><td>9.3 / 4.2</td></tr>
+        </tbody>
+      </table></div>
+      <p class="small">First 100 IndicVoices <code>valid</code> clips per language (conversational speech), greedy search, language given. This is not the official IndicVoices test set, and it was used to choose checkpoints. Scores were measured with sherpa-onnx; this page runs my port of the same streaming pipeline to onnxruntime-web. Sample sentences are read speech from Kathbath, served from my Indic ASR benchmark dataset.</p>
+    </div>
+  </details>
+</div></section>
+<!--demo-end-->
 
+<section class="section" id="experience"><div class="wrap">
+  <div class="reveal">
+    <span class="eyebrow">Experience</span>
+    <h2>Where I have shipped</h2>
+  </div>
+  <ol class="tl">
+    <li class="reveal">
+      <div class="when">Aug 2026 to Oct 2026</div>
+      <div>
+        <h3>AI Full Stack Intern <span>at Mondee</span></h3>
+        <p class="where">Hyderabad</p>
+        <p class="sum">Built a real-time Indic medical voice-to-voice assistant for Hindi, Marathi, Tamil and Telugu.</p>
+        <ul>
+          <li>Streaming recognition with SraVaani, MedGemma-4B reasoning, and speech synthesis with consent-gated voice cloning.</li>
+          <li>Ported a 444M FastConformer-TDT model from TorchScript to GGUF: 705/705 tensors matched, byte-identical transcripts, 6 to 7x faster than real time on a laptop CPU.</li>
+          <li>Packaged MedGemma-4B as a 4-bit GGUF (about 2.5 GB) so the full pipeline runs on a 4 GB GTX 1650.</li>
+          <li>Built a TTS evaluation harness with two independent ASR judges (WER, CER, real-time factor) across 5 languages; it set the production TTS choice and launch languages.</li>
+          <li>Designed orchestration for multi-step AI agents coordinating LLM calls, tool use and backend services.</li>
+        </ul>
+        <div class="chips"><span class="chip">SraVaani</span><span class="chip">MedGemma-4B</span><span class="chip">llama.cpp</span><span class="chip">parakeet.cpp</span><span class="chip">voice cloning</span></div>
+      </div>
+    </li>
+    <li class="reveal">
+      <div class="when">2024 to 2025</div>
+      <div>
+        <h3>Founder and Lead Engineer <span>at AtomAI and Axamine AI</span></h3>
+        <p class="where">Remote</p>
+        <p class="sum">Ran an AI and software studio delivering AI, automation and full-stack projects for clients in India, Canada, Australia and Russia, from scoping to delivery.</p>
+        <ul>
+          <li>Audio-to-claim medical coding prototype for a US healthcare client: Whisper transcription, MedGemma-4B fine-tuned with 4-bit LoRA for ICD-10, and FAISS retrieval over CMS coding guidelines.</li>
+          <li>Deterministic guardrails: validation against all 74,260 FY2025 ICD-10-CM codes and a laterality check that catches hallucinated left and right codes.</li>
+          <li>Axamine: a B2B multimodal diagnostic AI platform for hospitals and labs with on-device quantized inference, evaluated with practising doctors and backed by a government R&amp;D grant.</li>
+        </ul>
+        <div class="chips"><span class="chip">Whisper</span><span class="chip">LoRA</span><span class="chip">FAISS</span><span class="chip">RAG</span><span class="chip">VLMs</span></div>
+      </div>
+    </li>
+    <li class="reveal">
+      <div class="when">Until Jul 2026</div>
+      <div>
+        <h3>Research Intern <span>at IIIT Hyderabad, Bhashini</span></h3>
+        <p class="where">MeitY, Government of India, Hyderabad</p>
+        <p class="sum">Multilingual Indic text-to-speech for 8 languages: Gujarati, Hindi, Bengali, Marathi, Assamese, Odia, Punjabi and Manipuri.</p>
+        <ul>
+          <li>FastSpeech2-HS and HiFi-GAN, quantized to ONNX INT8 and shipped fully offline on Android (Kotlin, ONNX Runtime, AudioTrack streaming).</li>
+          <li>Open-sourced as Bhashini-TTS; also optimized on-device ASR for low-resource Indic languages.</li>
+        </ul>
+        <div class="chips"><span class="chip">FastSpeech2</span><span class="chip">HiFi-GAN</span><span class="chip">ONNX INT8</span><span class="chip">Android</span></div>
+      </div>
+    </li>
+  </ol>
+</div></section>
 
-    <!-- JavaScript Libraries -->
-    <script src="https://code.jquery.com/jquery-3.4.1.min.js"></script>
-    <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.4.1/js/bootstrap.bundle.min.js"></script>
-    <script src="lib/typed/typed.min.js"></script>
-    <script src="lib/easing/easing.min.js"></script>
-    <script src="lib/waypoints/waypoints.min.js"></script>
-    <script src="lib/owlcarousel/owl.carousel.min.js"></script>
-    <script src="lib/isotope/isotope.pkgd.min.js"></script>
-    <script src="lib/lightbox/js/lightbox.min.js"></script>
+<section class="section" id="models" style="padding-top:clamp(28px,4vw,48px)"><div class="wrap">
+  <div class="reveal">
+    <span class="eyebrow">Models on Hugging Face</span>
+    <h2>Fine-tuned, ported and quantized</h2>
+    <p class="lead">Released under <a href="https://huggingface.co/Henil1" target="_blank" rel="noopener">huggingface.co/Henil1</a>. Download counts are live from the Hub.</p>
+  </div>
 
-    <!-- Contact Javascript File -->
-    <script src="mail/jqBootstrapValidation.min.js"></script>
-    <script src="mail/contact.js"></script>
+  <article class="feature reveal">
+    <div>
+      <div class="chips"><span class="chip">LLM</span><span class="chip">LoRA</span><span class="chip">Unsloth</span><span class="chip">Q8_0 GGUF</span></div>
+      <h3>gpt-oss-20b for medical questions in Hindi and English</h3>
+      <p>A LoRA fine-tune of the 21B mixture-of-experts gpt-oss-20b, trained on Kaggle's free 2× T4 with Unsloth, then merged and converted to a Q8_0 GGUF for llama.cpp.</p>
+      <p class="warn">Research and education only, not a medical device. It still gets about half of the Hindi and 40% of the English questions wrong. The 22 GB GGUF needs GPUs, so there is no hosted demo.</p>
+      <div class="cta">
+        <a class="btn sm" href="https://huggingface.co/Henil1/gpt-oss-20b-medical-hindi-english-v1" target="_blank" rel="noopener">Model &#8599;</a>
+        <a class="btn sm" href="https://huggingface.co/Henil1/gpt-oss-20b-medical-hindi-english-v1-GGUF" target="_blank" rel="noopener">GGUF &#8599;</a>
+      </div>
+      <details>
+        <summary>How it is scored</summary>
+        <p style="font-size:14px">Each question goes in the training format with the answer line already started. The prediction is whichever of A, B, C or D gets the highest next-token log-probability.</p>
+<pre><code>reasoning language: English
+You are a medical education assistant. Think through the
+question in English and end with only
+'Correct answer: &lt;letter&gt;) &lt;option&gt;'.
 
-    <!-- Template Javascript -->
-    <script src="js/main.js"></script>
+Question: ...
+A) ...  B) ...  C) ...  D) ...
+&lt;|channel|&gt;final&lt;|message|&gt;Correct answer:</code></pre>
+      </details>
+    </div>
+    <div class="chart">
+      <h4>The fine-tune adds 4 to 5 points as an adapter, about 2 as a Q8 GGUF</h4>
+      <p class="sub">Direct-answer accuracy on MedMCQA-Indic, 400 test questions per language. Compare within one setup: runtimes and base quantizations differ.</p>
+      <div class="dumb" id="dumb"></div>
+      <div class="axis" aria-hidden="true"><span></span><span></span><span></span></div>
+      <div class="key"><span><i></i>gpt-oss-20b base</span><span><i class="ft"></i>fine-tuned</span></div>
+    </div>
+  </article>
+
+  <div class="grid g2">
+    <article class="card reveal">
+      <div class="top"><span class="kind">Speech recognition</span></div>
+      <h3>SraVaani-1.0 GGUF</h3>
+      <p>ARTPARK's 444M FastConformer-TDT Indic ASR shipped only as TorchScript. I recovered the undocumented architecture, rebuilt the checkpoint and converted it for parakeet.cpp: no Python, one file and one binary.</p>
+      <div class="nums"><span><b>705/705</b>tensors matched</span><span><b>660 MB</b>Q8 build</span><span><b data-dl="models/Henil1/Sravaani-1.0-GGUF">574</b>downloads, 30 days</span></div>
+      <a class="go" href="https://huggingface.co/Henil1/Sravaani-1.0-GGUF" target="_blank" rel="noopener">View model &#8599;</a>
+    </article>
+    <article class="card reveal">
+      <div class="top"><span class="kind">Text to speech</span></div>
+      <h3>rumik-oss-1 FP8 Dynamic</h3>
+      <p>Data-free FP8 quantization of Rumik's 3B expressive TTS for 22 Indic languages and English with llm-compressor. Output heads stay in bf16.</p>
+      <div class="nums"><span><b>7.1 to 4.0 GB</b>on disk</span><span><b>E4M3</b>weights and activations</span></div>
+      <a class="go" href="https://huggingface.co/Henil1/rumik-oss-1-FP8-Dynamic" target="_blank" rel="noopener">View model &#8599;</a>
+    </article>
+    <article class="card reveal">
+      <div class="top"><span class="kind">Dataset</span></div>
+      <h3>Universal Indic ASR benchmark</h3>
+      <p>A 30K-clip benchmark across 5 languages built from 9 public corpora, with no speaker or transcript shared between train and test.</p>
+      <div class="nums"><span><b>9</b>source corpora</span><span><b>5</b>languages</span><span><b data-dl="datasets/Henil1/universal-Indicasr-Bench-main">173</b>downloads, 30 days</span></div>
+      <a class="go" href="https://huggingface.co/datasets/Henil1/universal-Indicasr-Bench-main" target="_blank" rel="noopener">View dataset &#8599;</a>
+    </article>
+    <article class="card reveal">
+      <div class="top"><span class="kind">Vision language</span></div>
+      <h3>AxaVision ChestX</h3>
+      <p>ViT encoder with a GPT-2 decoder, fine-tuned to caption chest X-rays, from the Axamine healthcare AI work. Descriptive captions only, not a diagnosis.</p>
+      <div class="nums"><span><b>~250M</b>parameters</span><span><b>ViT + GPT-2</b>encoder-decoder</span></div>
+      <a class="go" href="https://huggingface.co/Henil1/vit-axavision-2-ChestX" target="_blank" rel="noopener">View model &#8599;</a>
+    </article>
+  </div>
+</div></section>
+
+<section class="section" id="projects"><div class="wrap">
+  <div class="reveal">
+    <span class="eyebrow">Projects</span>
+    <h2>Things I have built</h2>
+  </div>
+  <div class="grid g2">
+    <article class="card reveal">
+      <h3>TTS-AVATAR-1</h3>
+      <p>Real-time streaming talking-head avatar with Indic TTS. Stateless chunk rendering split across two T4 GPUs; frames stream over WebSocket with audio-clock A/V sync.</p>
+      <div class="nums"><span><b>390 to 190 ms</b>render per chunk</span><span><b>1.0x</b>real time</span></div>
+      <div class="chips"><span class="chip">Indic TTS</span><span class="chip">WebSocket</span><span class="chip">2× T4</span></div>
+      <a class="go" href="https://github.com/Henil21/TTS-AVATAR-1" target="_blank" rel="noopener">View on GitHub &#8599;</a>
+    </article>
+    <article class="card reveal">
+      <h3>Bhashini-TTS</h3>
+      <p>Offline Indic text-to-speech on Android: FastSpeech2-HS and HiFi-GAN in ONNX INT8, streamed through AudioTrack.</p>
+      <div class="nums"><span><b>8</b>languages</span><span><b>Offline</b>on Android</span></div>
+      <div class="chips"><span class="chip">Kotlin</span><span class="chip">ONNX Runtime</span><span class="chip">INT8</span></div>
+      <a class="go" href="https://github.com/Henil21/Bhashini-TTS" target="_blank" rel="noopener">View on GitHub &#8599;</a>
+    </article>
+    <article class="card reveal">
+      <h3>Meera</h3>
+      <p>An Electron agentic browser that completes multi-step web tasks on its own, using a perceive, think, act loop with set-of-marks element selection on a local LLM.</p>
+      <div class="chips" style="margin-top:auto"><span class="chip">Electron</span><span class="chip">Ollama</span><span class="chip">agents</span></div>
+    </article>
+    <article class="card reveal">
+      <h3>Indic-Lekhan</h3>
+      <p>Streaming Zipformer transducer trained with icefall, with per-language joiners that lock the output script. Runs live on this page.</p>
+      <div class="nums"><span><b>28 MB</b>INT8 ONNX</span><span><b>4</b>languages</span></div>
+      <div class="chips"><span class="chip">icefall</span><span class="chip">sherpa-onnx</span><span class="chip">onnxruntime-web</span></div>
+      <a class="go" href="#demo">Try it &#8593;</a>
+    </article>
+  </div>
+</div></section>
+
+<section class="section" id="research"><div class="wrap">
+  <div class="reveal">
+    <span class="eyebrow">Research, writing and skills</span>
+    <h2>Papers, books and the stack</h2>
+  </div>
+  <div class="grid">
+    <article class="card reveal"><span class="kind">Award</span><h3>Best Paper, FICTA-2025</h3><p>A Transformer model for Hindi tokenization and generation. Three more papers on MRI tumor classification and hate-speech detection.</p></article>
+    <article class="card reveal"><span class="kind">In preparation</span><h3>VyasVani</h3><p>A 2.7M-parameter character-level Sanskrit language model: test perplexity 4.83 against 7.27 for a Transformer baseline.</p></article>
+    <article class="card reveal"><span class="kind">Books</span><h3>Author of two books</h3><p>"Fundamentals of Natural Language Processing" and "Fundamentals of CNN with TensorFlow".</p></article>
+  </div>
+  <div class="skills">
+    <div class="card reveal"><h3>LLMs and ML</h3><div class="chips"><span class="chip">PyTorch</span><span class="chip">TensorFlow</span><span class="chip">Transformers</span><span class="chip">PEFT, LoRA, QLoRA</span><span class="chip">RAG, FAISS</span><span class="chip">sentence-transformers</span><span class="chip">agents, tool use</span><span class="chip">Ollama</span><span class="chip">Groq API</span></div></div>
+    <div class="card reveal"><h3>Speech</h3><div class="chips"><span class="chip">Whisper</span><span class="chip">NeMo FastConformer-TDT</span><span class="chip">icefall Zipformer</span><span class="chip">sherpa-onnx</span><span class="chip">FastSpeech2</span><span class="chip">HiFi-GAN</span><span class="chip">voice cloning</span><span class="chip">WER, CER, RTF</span></div></div>
+    <div class="card reveal"><h3>Inference and deployment</h3><div class="chips"><span class="chip">llama.cpp, GGUF</span><span class="chip">ONNX Runtime</span><span class="chip">FP8, INT8, 4-bit</span><span class="chip">llm-compressor</span><span class="chip">bitsandbytes</span><span class="chip">Android, Kotlin</span><span class="chip">Kaggle GPUs</span></div></div>
+    <div class="card reveal"><h3>Backend and web</h3><div class="chips"><span class="chip">Python</span><span class="chip">Flask</span><span class="chip">Node.js</span><span class="chip">TypeScript</span><span class="chip">Next.js</span><span class="chip">React</span><span class="chip">REST</span><span class="chip">WebSockets</span><span class="chip">PostgreSQL</span><span class="chip">MySQL</span><span class="chip">SQLite</span></div></div>
+  </div>
+  <div class="edu">
+    <div class="card reveal"><span class="kind">2023 to 2026</span><h3>B.Tech, Artificial Intelligence</h3><p>Parul University, Vadodara. CGPA 8.30/10</p></div>
+    <div class="card reveal"><span class="kind">2020 to 2023</span><h3>Diploma, Information Technology</h3><p>ITM (SLS) Baroda University, Vadodara</p></div>
+  </div>
+</div></section>
+
+<section id="contact"><div class="wrap">
+  <div class="contact reveal">
+    <span class="eyebrow">Contact</span>
+    <h2>Building speech or LLM products for Indian languages?</h2>
+    <p class="lead">I am happy to talk about fine-tuning, voice agents, or getting a model small and fast enough for the device it has to run on.</p>
+    <div class="cta">
+      <a class="btn pri" href="mailto:henilsinhrajraj@gmail.com">henilsinhrajraj@gmail.com</a>
+      <a class="btn" href="https://www.linkedin.com/in/henilsinh-raj" target="_blank" rel="noopener">LinkedIn</a>
+      <a class="btn" href="https://github.com/Henil21" target="_blank" rel="noopener">GitHub</a>
+      <a class="btn" href="https://huggingface.co/Henil1" target="_blank" rel="noopener">Hugging Face</a>
+    </div>
+  </div>
+</div></section>
+</main>
+
+<footer><div class="wrap"><span>&#169; 2026 Henilsinh Raj</span><span>Static site. The speech demo runs in your browser; audio never leaves your device.</span></div></footer>
+
+<script src="https://cdn.jsdelivr.net/npm/onnxruntime-web@1.30.0/dist/ort.min.js" defer></script>
+<script src="lekhan.js" defer></script>
+<script src="app.js" defer></script>
 </body>
-
 </html>
